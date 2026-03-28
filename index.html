@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe kenzo - 日常に、一杯の深呼吸を。</title>
+    <meta name="description" content="こだわりの自家焙煎豆と手作りスイーツで、ホッと一息つける時間を提供するカフェ「Cafe kenzo」の公式サイトです。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <h1 class="logo"><a href="#hero">Cafe kenzo</a></h1>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#access" class="nav-link">Access</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Menu" id="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <!-- Mobile Nav -->
+        <div class="mobile-nav" id="mobile-nav">
+            <ul class="mobile-nav-list">
+                <li><a href="#about" class="mobile-nav-link">About</a></li>
+                <li><a href="#menu" class="mobile-nav-link">Menu</a></li>
+                <li><a href="#access" class="mobile-nav-link">Access</a></li>
+                <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-content">
+                <h2 class="hero-title">日常に、<br class="sp-br">一杯の深呼吸を。</h2>
+                <a href="#menu" class="btn btn-primary">メニューを見る</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section about" id="about">
+            <div class="container">
+                <h2 class="section-title">私たちについて<span class="en">About us</span></h2>
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&q=80&w=800" alt="店長がコーヒーを淹れている様子">
+                    </div>
+                    <div class="about-text">
+                        <p class="lead-text">こだわりの自家焙煎豆と手作りスイーツで、<br>ホッと一息つける時間を提供します。</p>
+                        <p>毎日忙しく過ごすあなたへ、少しだけ立ち止まってリラックスできる場所をご用意しました。<br>一杯ずつ丁寧にハンドドリップで淹れるコーヒーは、豆本来の豊かな香りと深いコクを引き出しています。<br>店内で焼き上げる特製スイーツとともに、穏やかな時間をお過ごしください。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="section menu" id="menu">
+            <div class="container">
+                <h2 class="section-title">メニュー<span class="en">Menu</span></h2>
+                
+                <div class="menu-grid">
+                    <!-- Menu Item 1 -->
+                    <div class="menu-card">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&q=80&w=600" alt="自家焙煎ブレンドコーヒー">
+                        </div>
+                        <div class="menu-card-content">
+                            <h3 class="menu-item-name">自家焙煎ブレンドコーヒー</h3>
+                            <p class="menu-item-price">¥550</p>
+                            <p class="menu-item-desc">当店の看板メニュー。深いコクとスッキリした後味が特徴です。</p>
+                        </div>
+                    </div>
+                    <!-- Menu Item 2 -->
+                    <div class="menu-card">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&q=80&w=600" alt="カフェラテ">
+                        </div>
+                        <div class="menu-card-content">
+                            <h3 class="menu-item-name">カフェラテ</h3>
+                            <p class="menu-item-price">¥600</p>
+                            <p class="menu-item-desc">濃厚なエスプレッソと、きめ細かいスチームミルクの絶妙なバランス。</p>
+                        </div>
+                    </div>
+                    <!-- Menu Item 3 -->
+                    <div class="menu-card">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1550832369-078b66e01aeb?auto=format&fit=crop&q=80&w=600" alt="季節の手作りケーキ">
+                        </div>
+                        <div class="menu-card-content">
+                            <h3 class="menu-item-name">季節の手作りタルト</h3>
+                            <p class="menu-item-price">¥650</p>
+                            <p class="menu-item-desc">旬のフルーツをたっぷり使った、コーヒーに合う自家製タルトです。</p>
+                        </div>
+                    </div>
+                    <!-- Menu Item 4 -->
+                    <div class="menu-card">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1495147466023-e6a4b37fb761?auto=format&fit=crop&q=80&w=600" alt="クラシックプリン">
+                        </div>
+                        <div class="menu-card-content">
+                            <h3 class="menu-item-name">クラシックプリン</h3>
+                            <p class="menu-item-price">¥500</p>
+                            <p class="menu-item-desc">固めに焼き上げた昔ながらの濃厚プリン。ほろ苦いカラメルとともに。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Access Section -->
+        <section class="section access" id="access">
+            <div class="container">
+                <h2 class="section-title">アクセス・店舗情報<span class="en">Access</span></h2>
+                
+                <div class="access-content">
+                    <div class="access-info">
+                        <h3 class="shop-name">Cafe kenzo</h3>
+                        <table class="info-table">
+                            <tbody>
+                                <tr>
+                                    <th>住所</th>
+                                    <td>〒060-0000<br>北海道札幌市中央区ダミー町1-2-3</td>
+                                </tr>
+                                <tr>
+                                    <th>営業時間</th>
+                                    <td>10:00 - 19:00（L.O 18:30）</td>
+                                </tr>
+                                <tr>
+                                    <th>定休日</th>
+                                    <td>毎週火曜日・第3水曜日</td>
+                                </tr>
+                                <tr>
+                                    <th>電話番号</th>
+                                    <td>011-000-0000</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="access-map">
+                        <div class="map-placeholder">
+                            <span>Google Map Thumbnail</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact" id="contact">
+            <div class="container">
+                <h2 class="section-title">お問い合わせ・ご予約<span class="en">Contact</span></h2>
+                
+                <p class="contact-desc">席のご予約やお問い合わせは、以下のフォームよりお気軽にご連絡ください。<br>※休業日の場合、お返事が遅れることがございますのでご了承ください。</p>
+                
+                <form class="contact-form" action="#" method="POST" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">お名前 <span class="required">必須</span></label>
+                        <input type="text" id="name" name="name" required placeholder="山田 太郎">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">メールアドレス <span class="required">必須</span></label>
+                        <input type="email" id="email" name="email" required placeholder="example@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">メッセージ <span class="required">必須</span></label>
+                        <textarea id="message" name="message" rows="5" required placeholder="お問い合わせ内容をご記入ください"></textarea>
+                    </div>
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-primary" onclick="event.preventDefault(); alert('送信されたと仮定します');">送信する</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <h2 class="footer-logo">Cafe kenzo</h2>
+            <div class="social-links">
+                <a href="#" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8.049c0-1.503-1.098-2.616-2.5-3.04l-.004-.002-1.026-.307-2.31.692-.016.005C8.75 5.8 7.6 6.945 7.6 8.35v6.526c0 1.503 1.098 2.616 2.5 3.04l.004.002 1.026.307 2.31-.692.016-.005C14.85 17.5 16 16.355 16 14.95V8.05z"/><path d="M11.8 12.3a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>
+                </a>
+                <a href="#" aria-label="Twitter">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+                </a>
+            </div>
+            <p class="copyright">&copy; 2026 Cafe kenzo</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
